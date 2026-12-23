@@ -10,9 +10,9 @@
 [![License](https://img.shields.io/github/license/IvoryDD-dev/nikke-ru-translation?style=for-the-badge)](LICENSE)
 [![Site](https://img.shields.io/badge/site-ivorydd--dev.github.io-blue?style=for-the-badge)](https://ivorydd-dev.github.io/nikke-ru-translation/)
 
-**Скачать русификатор NIKKE / русский перевод GODDESS OF VICTORY: NIKKE (PC, версия 153.6.10)** — полный перевод текста игры: сюжет, интерфейс, персонажи, навыки, события, предметы и системные сообщения. **604 325 строк в 33 таблицах `Locale_*`** (458 683 уникальные строки).
+**Скачать русификатор NIKKE / русский перевод GODDESS OF VICTORY: NIKKE (PC, версия 153.6.10)** — полный перевод текста игры: сюжет, интерфейс, персонажи, навыки, события, предметы и системные сообщения. **606 341 строка в 33 таблицах `Locale_*`** (605 427 с непустым EN; 459 609 уникальных строк; переведено 571 943 строки).
 
-**NIKKE Russian translation / RU localization for GODDESS OF VICTORY: NIKKE (PC 153.6.10)** — full Russian text dataset (604,325 in-game rows, 458,683 unique strings, 33 `Locale_*` tables) + Python patch builder for NKDB `.lsc`/`.lss` containers.
+**NIKKE Russian translation / RU localization for GODDESS OF VICTORY: NIKKE (PC 153.6.10)** — full Russian text dataset (605,427 non-empty EN rows, 459,609 unique strings, 33 `Locale_*` tables; 571,943 rows translated) + Python patch builder for NKDB `.lsc`/`.lss` containers.
 
 > Фанатский проект, не аффилирован с Shift Up Corp. / Proxima Beta. Оригинальные файлы игры в репозиторий не входят.
 
@@ -24,8 +24,9 @@
 
 ## Что внутри
 
-- 33 таблицы `Locale_*` (`Locale_MainScenario`, `Locale_SubScenario`, `Locale_NikkeEpisode`, `Locale_Counseling`, `Locale_Event`, `Locale_Character`, `Locale_Skill`, `Locale_System`, `Locale_Item`, `Locale_Stage`, `Locale_Tutorial` и др.);
-- **604 325** строк с непустым английским текстом, **458 683** уникальные строки;
+- 33 таблицы `Locale_*` (`Locale_MainScenario`, `Locale_SubScenario`, `Locale_NikkeEpisode`, `Locale_Counseling`, `Locale_Event`, `Locale_Character`, `Locale_Skill`, `Locale_System`, `Locale_Item`, `Locale_Stage`, `Locale_Tutorial`, `Locale_DaveSystem` и др.);
+- **605 427** строк с непустым английским текстом (606 341 строка всего), **459 609** уникальных строк; переведено **571 943** строки, остальные — имена/почты/ID/служебные нетекстовые строки;
+- дополнительный набор `data/nikke_extra.jsonl.gz`: 263 русских поисковых алиаса персонажей (`CharacterSearchTable_en`), 1 691 поисковое слово навыков (`CharacterSkillSearchTable_en`) и 7 строк `AppInfo`.
 - переводы хранятся в `data/nikke_ru.jsonl.gz`: `{"table", "key", "en_sha256", "ru"}` — оригинальный английский текст в публичный набор не входит, только его SHA-256;
 - сохранены теги и плейсхолдеры: `<color=#00AEFF>`, `</color>`, `<word_group=10025>`, `</word_group>`, `<b>`, `{0}`, `{description_value_01}`, `{AccountData.NickName}`, `[[REDACT]]`, `[[/REDACT]]`, переносы строк и числа;
 - глоссарий имён и терминов: `data/glossary_ru.tsv`.
@@ -69,7 +70,7 @@ python tools/apply_translation.py --game-dir "C:\NIKKE" --out-dir build
 
 ## English
 
-**NIKKE Russian translation / RU localization for GODDESS OF VICTORY: NIKKE (PC 153.6.10).** Full Russian text dataset: 604,325 in-game strings across 33 `Locale_*` tables (458,683 unique strings) — story, UI, characters, skills, events, items and system messages. `data/nikke_ru.jsonl.gz` stores `{"table","key","en_sha256","ru"}` (no original English text, only SHA-256 hashes). `tools/apply_translation.py` decrypts NKDB `.lsc`/`.lss` containers from your own clean game copy, verifies EN hashes, updates the `en` column and re-encrypts/verifies the files into `build/`.
+**NIKKE Russian translation / RU localization for GODDESS OF VICTORY: NIKKE (PC 153.6.10).** Full Russian text dataset: 605,427 EN rows across 33 `Locale_*` tables (459,609 unique strings; 571,943 translated rows) plus Russian search aliases/keywords and AppInfo — story, UI, characters, skills, events, items and system messages. `data/nikke_ru.jsonl.gz` stores `{"table","key","en_sha256","ru"}` (no original English text, only SHA-256 hashes); `data/nikke_extra.jsonl.gz` adds search aliases/keywords and AppInfo. `tools/apply_translation.py` decrypts NKDB `.lsc`/`.lss` containers from your own clean game copy, verifies EN hashes, updates the `en` column, inserts Russian search aliases/keywords and re-encrypts/verifies the files into `build/`.
 
 Looking for a *NIKKE русский перевод / русификатор NIKKE / Nikke RU patch*? Download the latest release. No game files, `.nds` signature bypass or anti-cheat bypass are included; modified tables target local/offline loaders or private-server setups that accept unsigned localization files. Not affiliated with Shift Up Corp. / Proxima Beta.
 

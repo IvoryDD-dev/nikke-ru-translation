@@ -56,6 +56,15 @@ def map_saus_files():
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser(description="Extract EN Locale_* tables from local NIKKE PC installation")
+    ap.add_argument("--game-dir", default=r"C:\NIKKE", help="NIKKE root folder containing NIKKE and Unity folders")
+    args = ap.parse_args()
+    global GAME, PATCH, SAUS, LSS
+    GAME = pathlib.Path(args.game_dir)
+    PATCH = GAME / "Unity" / "com_proximabeta_NIKKE" / "com.shiftup.patch"
+    SAUS = PATCH / "saus"
+    LSS = GAME / "NIKKE" / "game" / "nikke_Data" / "StreamingAssets" / "lss"
     t0 = time.time()
     (WORK / "orig_sql").mkdir(parents=True, exist_ok=True)
     (WORK / "tables").mkdir(parents=True, exist_ok=True)
@@ -65,7 +74,7 @@ def main():
     for lsc in sorted(LSS.glob("Locale_*.lsc")):
         targets.append({"logical_name": lsc.name, "source": "client_lss", "path": lsc})
     for key, path in sorted(mapping.items()):
-        if not key.startswith("Locale_"):
+        if not (key.startswith("Locale_") or key.startswith("lss/Locale_")):
             continue
         if not (key.endswith(".lsc") or key.endswith(".lss")):
             continue
