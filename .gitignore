@@ -1,0 +1,13 @@
+# local work
+work/
+build/
+downloads/
+*.db
+*.sqlite
+*.lsc
+*.lss
+*.nds
+*.log
+__pycache__/
+*.pyc
+.env

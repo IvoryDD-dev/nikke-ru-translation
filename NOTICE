@@ -1,0 +1,21 @@
+NIKKE RU — fan translation notice
+
+This repository contains an unofficial, non-commercial Russian fan translation
+dataset for the PC game GODDESS OF VICTORY: NIKKE (client 153.6.10), plus tools
+for extracting and applying it to a user's own legally obtained game copy.
+
+GODDESS OF VICTORY: NIKKE, its characters, story, names and original text are
+the property of their respective rights holders (Shift Up Corp. / Proxima Beta
+and affiliates). This project is not affiliated with or endorsed by them.
+
+The repository does not contain the game client, game binaries, original .lsc
+files, signatures or anti-cheat bypasses. Russian translations in data/ are
+provided "as is" for personal, non-commercial use. Original English text is
+referenced only by SHA-256 hashes in the public dataset.
+
+Tools under tools/ are licensed under the MIT License (see LICENSE).
+
+Third-party credits:
+- tools/nkdb.py is adapted from kraskaff/Nikkerus tools/nkdb.py
+  (MIT License, Copyright (c) 2026 NIKKE RU contributors).
+- NKDB container format research belongs to the NIKKE modding community.
