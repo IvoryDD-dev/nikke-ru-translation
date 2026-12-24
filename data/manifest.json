@@ -9,8 +9,8 @@
   "file": "nikke_ru.jsonl.gz",
   "format": "{\"table\",\"key\",\"en_sha256\",\"ru\"}",
   "rows": 571943,
-  "size": 38826450,
-  "sha256": "2ab57af8dbee02c405033e9fa8f6036e7921d54ecfda8a5957b314290e9ae89d",
+  "size": 38820497,
+  "sha256": "e4aa842b71c8882fe254b3b69b4efe45b61c625039fca1f3fd53aafd3c93ff29",
   "tables": {
    "Locale_BeforeInstall": 500,
    "Locale_Bgm": 184,
@@ -115,20 +115,20 @@
    "Locale_Character": {
     "rows_translated": 17031,
     "output": "build\\saus\\raw\\aa26f529de367214fc34e2103d1c9256.lsc",
-    "output_size": 6800062,
-    "output_sha256": "96d83d0edd3eb02d89ee158f8fcd260c0b370771555334a946e950b62d8af58b"
+    "output_size": 6800082,
+    "output_sha256": "b1ce201c214a7bd4b94dc602f284fe62999dd79a82827f55f50dca628c10f4c1"
    },
    "Locale_CharacterCostume": {
     "rows_translated": 418,
     "output": "build\\saus\\raw\\3b1619df124ac65da701b57cfe72c49e.lsc",
-    "output_size": 91451,
-    "output_sha256": "b15885b1a2d3f0e0381eeb286c07149daf4cc93532d2f127060a653f78ed94da"
+    "output_size": 91439,
+    "output_sha256": "b1334fb2228dff63919d52e1807a72f9e4b8a03f1634db4ef72f93d87ed21b94"
    },
    "Locale_Counseling": {
     "rows_translated": 44577,
     "output": "build\\saus\\raw\\b898242d41d7fec71c5e6eddb44096ab.lsc",
-    "output_size": 15087075,
-    "output_sha256": "374f3da53f3b1a0ada1374f020135ca829b2ac1be8df22021f31d2cf6d3dd1b7"
+    "output_size": 15086389,
+    "output_sha256": "4c6bbc76a79873087f3c8e1cc58dd0e38fefdcdbef777ce7766454e92c07e43e"
    },
    "Locale_DaveSystem": {
     "rows_translated": 1092,
@@ -151,26 +151,26 @@
    "Locale_Event": {
     "rows_translated": 10442,
     "output": "build\\saus\\raw\\413a02240f36a1486c9b91c442a8e791.lsc",
-    "output_size": 4542989,
-    "output_sha256": "001b731cb453aab9601c8e78b61a2c3b049b1d85a1f8b8aba8e2a37525174cf9"
+    "output_size": 4542744,
+    "output_sha256": "eef7eb525b23c2e9be177f045a1c2ec8db80279b19477c24dd68a2f8c26b3bf1"
    },
    "Locale_InAppShopProduct": {
     "rows_translated": 363,
     "output": "build\\saus\\raw\\f8daddb00fd29e82d5241cab6dbd27f3.lsc",
-    "output_size": 126223,
-    "output_sha256": "7842e49d104772046c2b7579a263c2bee5706c483ef23ab9a7b11e8006e9e80f"
+    "output_size": 126311,
+    "output_sha256": "058703cdc571a0cac7a48c46e85e6a1705c48f7ea94d557b539148f8003226fa"
    },
    "Locale_Item": {
     "rows_translated": 2151,
     "output": "build\\saus\\raw\\a68baf26f2a0b662d310fb9ce96e03e3.lsc",
-    "output_size": 1676745,
-    "output_sha256": "dd2139cfb33cd40bc41801bfb6ff772d63f8af7797a11aa71c456bc41ac945a3"
+    "output_size": 1677022,
+    "output_sha256": "31efc418a1b1611cdb255bea75e9712b49b1be803643bb8d4c906f118ca0586a"
    },
    "Locale_LiveWallpaper": {
     "rows_translated": 951,
     "output": "build\\saus\\raw\\a7271206704fc335ffa9b90629bc9ff4.lsc",
-    "output_size": 214665,
-    "output_sha256": "43444ceb3f7bf8b30717e02aa3f6e2c8c30bbeedb630b3836300b915205410eb"
+    "output_size": 215121,
+    "output_sha256": "0806138ef589290f0bcacfb0709583d58ba7745ef10f31d0acff975008ab62bc"
    },
    "Locale_Lycoris": {
     "rows_translated": 201,
@@ -181,20 +181,20 @@
    "Locale_MainQuest": {
     "rows_translated": 1569,
     "output": "build\\saus\\raw\\a8466e2f94f83002cd1a9868c05e6030.lsc",
-    "output_size": 199397,
-    "output_sha256": "4e5727e4a80d99f8f74a8f69cc9aa9d8aed8bd6677a68a5471cbfcfa6bb7c952"
+    "output_size": 199387,
+    "output_sha256": "9e270643c25ec9d216bfb1dcd6fdb23157e0f756e877d4308c58479cfb5dcf4d"
    },
    "Locale_MainScenario": {
     "rows_translated": 155273,
     "output": "build\\saus\\raw\\1a64180da1c22c77c847e0fb91353856.lsc",
-    "output_size": 55620243,
-    "output_sha256": "52a5cba1ea61525662e012c2a6d99bf24ff82751950f08da7a079dbe841026d0"
+    "output_size": 55624217,
+    "output_sha256": "2320404773636e0607d5d791f9279707aefa2d26f7d0eee828f39e4f40b6fc29"
    },
    "Locale_Memorial": {
     "rows_translated": 644,
     "output": "build\\saus\\raw\\435bc5ff46b020b188e223609dd56e3a.lsc",
-    "output_size": 829283,
-    "output_sha256": "e07a4e68b8b6601bc33fc6c27ce31003350b3ff0432707844c2ea885d864a427"
+    "output_size": 829349,
+    "output_sha256": "6e00d37d895248a1ec24d4b4b145190edceb199c10a759da25587200245e35df"
    },
    "Locale_Monster": {
     "rows_translated": 3160,
@@ -205,8 +205,8 @@
    "Locale_NikkeEpisode": {
     "rows_translated": 106057,
     "output": "build\\saus\\raw\\3eb6616301b8f2113daab67a74d3c51d.lsc",
-    "output_size": 35148370,
-    "output_sha256": "af103aa317b28f7aa9de5cfb63d117f58dec1c5f4eea9571bd580c03dd640c0d"
+    "output_size": 35154036,
+    "output_sha256": "d6dba8a2b6f40d9befbe727521a96f88bdf13c63045d59bc57b13b6a4dfe2b10"
    },
    "Locale_Outpost": {
     "rows_translated": 259,
@@ -217,8 +217,8 @@
    "Locale_Profile": {
     "rows_translated": 2505,
     "output": "build\\saus\\raw\\700b94c875cc72040d83550c7083660c.lsc",
-    "output_size": 693857,
-    "output_sha256": "a5c552f319f76e26ec3f82579df349f9a5ab93aad75ca74ea3159f0d352c9a33"
+    "output_size": 694598,
+    "output_sha256": "088d10b6d5d80ba996cb34753f1b3773a633fb7131117e09598782935d9209e8"
    },
    "Locale_Protocol_Error": {
     "rows_translated": 203,
@@ -229,14 +229,14 @@
    "Locale_SideStory": {
     "rows_translated": 10428,
     "output": "build\\saus\\raw\\e00cbcb98a07f8ec6b41bdefe78b2970.lsc",
-    "output_size": 3505637,
-    "output_sha256": "2e4ab43185acc699df13e3dbcb596a357e4379e803a2c1144cf7fc3d331b5a24"
+    "output_size": 3505321,
+    "output_sha256": "e529b53f2684678f11369ab9e23291abb7a4a56ec00e40b1b41ce8778e163ea1"
    },
    "Locale_Skill": {
     "rows_translated": 3566,
     "output": "build\\saus\\raw\\15d4e6bbc7bd4675bd6d89c674bc67a1.lsc",
-    "output_size": 2755121,
-    "output_sha256": "3f0efbf49530a8a7169070a9d317eb4c355c2f188624b90f3e613e339cfdecf5"
+    "output_size": 2754977,
+    "output_sha256": "e111df3ecad191c5c3e05eda401dbdb95c0d9dc9e40342acc6e3ce19ecc2483b"
    },
    "Locale_Stage": {
     "rows_translated": 5419,
@@ -253,20 +253,20 @@
    "Locale_SubScenario": {
     "rows_translated": 121022,
     "output": "build\\saus\\raw\\dd8c72335e927ee9e7470722d8dfedd6.lsc",
-    "output_size": 40847019,
-    "output_sha256": "cc760dd4c5aab4a3957336cac82fcf042f530afd75f97e0773c24a02db730219"
+    "output_size": 40848440,
+    "output_sha256": "bb2f6bffef8e20bd0a94a8df5d368500980cf3b16c858141ba876b76d26bd4c0"
    },
    "Locale_SuddenMessage": {
     "rows_translated": 37555,
     "output": "build\\saus\\raw\\485a4e5a5cc5c52c07946cb7473b9c54.lsc",
-    "output_size": 10090896,
-    "output_sha256": "e18a7e74c1fd55acfb833a7872925a27016f325754ea7a627956ad6002a69355"
+    "output_size": 10091414,
+    "output_sha256": "fb3f2676d52c9e119b52b5e14fc81dbff7c527b982af6d43317f620ff5ad8703"
    },
    "Locale_SuddenStory": {
     "rows_translated": 31332,
     "output": "build\\saus\\raw\\881c640344c848ac3f4ec2962aaa07c4.lsc",
-    "output_size": 10133554,
-    "output_sha256": "5bb18eb94454df9b36a2ebef8c3205c64dce7c3a1baf2196c682d726cd2cf4ae"
+    "output_size": 10133397,
+    "output_sha256": "ac3fd461d6cce6b4ebc8c4b21256c11e2784308e17ae0dd07c2ecd94bf899a2b"
    },
    "Locale_Surface": {
     "rows_translated": 371,
@@ -283,14 +283,14 @@
    "Locale_System": {
     "rows_translated": 10979,
     "output": "build\\saus\\raw\\bd1ffc09082ff992536b1abdcc739d61.lsc",
-    "output_size": 3468289,
-    "output_sha256": "13f431ca98b623f81e88e20efef7e7e55cbe1a06543914c98e642a6d3ce6ad04"
+    "output_size": 3468667,
+    "output_sha256": "4a5decc9c3fd2450b9312df22061721136d0aefe0e45711a0f7de9ae6313396d"
    },
    "Locale_Trigger": {
     "rows_translated": 1710,
     "output": "build\\saus\\raw\\5bb2e2585bb8860ceae3bb88c306b1f7.lsc",
-    "output_size": 223047,
-    "output_sha256": "f3104d43c324e3e60043aa721092b9bb3df9f50720ec749b9658215ac159e039"
+    "output_size": 223027,
+    "output_sha256": "cba92f4f7bb9a7ef38b25fec3f319210adf654fa4f616ef38ca8052699bd5528"
    },
    "Locale_Tutorial": {
     "rows_translated": 859,
@@ -306,16 +306,16 @@
   "No .nds signature bypass or anti-cheat bypass is included; modified tables need a loader that accepts unsigned files.",
   "SQLCipher-like keys and game files are not included."
  ],
- "revision": "v1.2",
+ "revision": "v1.3",
  "qa_pass": {
-  "revision": "v1.2",
+  "revision": "v1.3",
   "date": "2026-12-24",
   "tool": "tools/qa_translation.py",
-  "rows_changed": 944,
+  "rows_changed_v11": 944,
   "term_normalization_rows": 175,
   "ark_city_rows": 4835,
-  "manual_fixes": 6,
   "atk_unified_rows": 114,
-  "notes": "v1.1 QA edits + Ark Rangers => Арк Рейнджерс; v1.2: Ark (the city) => Арк instead of Ковчег (glossary updated); EN hashes unchanged."
+  "canonicalization_rows": 3798,
+  "notes": "v1.3: canonical names and terms (Snow White=Белоснежка, Red Hood=Ред Худ, Eden=Эдем, Scarlet=Скарлет, Blanc=Блан, Noir=Нуар, Alice=Алиса, Little Mermaid=Русалочка, Snow Crane=Сноу Крейн, Noise=Нойз, Helm=Хелм, Liter=Литер, Marian=Мариан, Jackal=Джекал, Maid Cafe=Кафе горничных, Champion Arena=Арена Чемпионов, Harmony Cube=Куб Гармонии, Coin Rush=Монетный Раш, Pilgrim Tower=Башня Пилигрима, Missilis=Миссилис/Миссилис Индастри, Tetra=Тетра/Тетра Лайн, Latin character names -> Cyrillic). EN hashes unchanged."
  }
 }
