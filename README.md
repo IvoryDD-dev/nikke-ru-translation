@@ -1,7 +1,8 @@
-# NIKKE RU — русский перевод GODDESS OF VICTORY: NIKKE (PC 153.6.10)
+# NIKKE RU — русификатор NIKKE онлайн (русский перевод GODDESS OF VICTORY: NIKKE, PC 153.6.10)
 
-![NIKKE RU — русский перевод GODDESS OF VICTORY: NIKKE (PC 153.6.10)](docs/assets/banner.svg)
+![NIKKE RU — русификатор NIKKE онлайн для официального PC-клиента](docs/assets/banner.png)
 
+[![Скачать NIKKE_RU_Online_Setup.exe](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-NIKKE_RU_Online_Setup.exe-e11d48?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/IvoryDD-dev/nikke-ru-translation/releases/latest/download/NIKKE_RU_Online_Setup.exe)
 [![Release](https://img.shields.io/github/v/release/IvoryDD-dev/nikke-ru-translation?label=release&style=for-the-badge)](https://github.com/IvoryDD-dev/nikke-ru-translation/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/IvoryDD-dev/nikke-ru-translation/total?style=for-the-badge)](https://github.com/IvoryDD-dev/nikke-ru-translation/releases)
 [![Stars](https://img.shields.io/github/stars/IvoryDD-dev/nikke-ru-translation?style=for-the-badge)](https://github.com/IvoryDD-dev/nikke-ru-translation/stargazers)
@@ -10,7 +11,7 @@
 [![License](https://img.shields.io/github/license/IvoryDD-dev/nikke-ru-translation?style=for-the-badge)](LICENSE)
 [![Site](https://img.shields.io/badge/site-ivorydd--dev.github.io-blue?style=for-the-badge)](https://ivorydd-dev.github.io/nikke-ru-translation/)
 
-**Скачать русификатор NIKKE / русский перевод GODDESS OF VICTORY: NIKKE (PC, версия 153.6.10)** — полный перевод текста игры: сюжет, интерфейс, персонажи, навыки, события, предметы и системные сообщения. **606 341 строка в 33 таблицах `Locale_*`** (605 427 с непустым EN; 459 609 уникальных строк; переведено 571 943 строки).
+**Русификатор NIKKE онлайн** — русский перевод GODDESS OF VICTORY: NIKKE (PC, версия 153.6.10) для официального онлайн-клиента: сюжет, интерфейс, персонажи, навыки, события, предметы и системные сообщения. **606 341 строка в 33 таблицах `Locale_*`** (605 427 с непустым EN; 459 609 уникальных строк; переведено 571 943 строки). Один EXE — скачал, запустил, играешь на русском.
 
 **NIKKE Russian translation / RU localization for GODDESS OF VICTORY: NIKKE (PC 153.6.10)** — full Russian text dataset (605,427 non-empty EN rows, 459,609 unique strings, 33 `Locale_*` tables; 571,943 rows translated) + Python patch builder for NKDB `.lsc`/`.lss` containers.
 
