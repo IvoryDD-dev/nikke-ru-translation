@@ -2,6 +2,8 @@
 work/
 build/
 downloads/
+dist/
+online/build/
 *.db
 *.sqlite
 *.lsc

@@ -18,9 +18,39 @@
 
 ## Скачать
 
-- **[Релиз v1 (скачать)](https://github.com/IvoryDD-dev/nikke-ru-translation/releases/latest)** — `nikke-ru-v1.zip` (данные перевода, патчер, документация) и `SHA256SUMS.txt`.
+- **Онлайн-установщик для PC-клиента (Windows x64, один EXE):** [`NIKKE_RU_Online_Setup.exe`](https://github.com/IvoryDD-dev/nikke-ru-translation/releases/latest/download/NIKKE_RU_Online_Setup.exe) + `SHA256SUMS.txt` в последнем релизе — скачал, запустил, русский текст в официальном онлайн-клиенте. Подробнее: [Онлайн-установщик](#онлайн-установщик-для-pc-клиента-windows).
+- **[Релиз v1 (скачать)](https://github.com/IvoryDD-dev/nikke-ru-translation/releases/tag/v1)** — `nikke-ru-v1.zip` (данные перевода, патчер, документация) и `SHA256SUMS.txt`.
 - Страница проекта: [ivorydd-dev.github.io/nikke-ru-translation](https://ivorydd-dev.github.io/nikke-ru-translation/).
-- В репозитории: `data/nikke_ru.jsonl.gz` (перевод), `data/glossary_ru.tsv` (глоссарий), `tools/` (извлечение и сборка).
+- В репозитории: `data/nikke_ru.jsonl.gz` (перевод), `data/glossary_ru.tsv` (глоссарий), `tools/` (извлечение и сборка), `online/` (онлайн-установщик и исходники прокси).
+
+## Онлайн-установщик для PC-клиента (Windows)
+
+Один файл `NIKKE_RU_Online_Setup.exe` (~54 МБ) — для установленной официальной PC-версии NIKKE (Windows 10/11 x64). Python и игровые файлы не требуются, готовые базы в EXE не входят.
+
+1. Скачайте `NIKKE_RU_Online_Setup.exe` и при желании сверьте SHA-256 с `SHA256SUMS.txt` из релиза.
+2. Закройте игру и лаунчер, запустите установщик.
+3. Установщик сам найдёт папку игры (обычно `C:\NIKKE`), попросит подтвердить путь и установку (15–30 секунд).
+4. Запустите игру через официальный лаунчер NIKKE; в настройках игры должен быть выбран английский язык (**English**) — перевод подменяет английские строки.
+
+Что делает установщик:
+
+- локально собирает 36 русских SQLite-баз из файлов вашей игры (расшифровывает NKDB, сверяет `en_sha256`, поэтому строки от других версий игры не портятся, а пропускаются) — готовые базы в EXE не входят;
+- сохраняет оригинальный `sqlite3.dll` в `%LOCALAPPDATA%\NIKKE_RU\backup`, кладёт его копию как `sqlite3_orig.dll` рядом с прокси и в корень `NIKKE\game`;
+- ставит чистый прокси `sqlite3.dll` (clean-room, MIT, исходники — `online/proxy/`; экспортирует те же 285 функций и ординалов, что и оригинал), который перенаправляет открытие английских таблиц (`lss`, `saus\raw`) на русские базы из `%LOCALAPPDATA%\NIKKE_RU\db`;
+- подписанные файлы данных игры (`.lsc`, `.lss`, `.ndb`) не изменяет — заменяется только `Plugins\x86_64\sqlite3.dll` (оригинал сохраняется в бэкапе и как `sqlite3_orig.dll`).
+
+**Удаление / восстановление:**
+
+- запустите установщик ещё раз и выберите `2 — удалить`, либо запустите `%LOCALAPPDATA%\NIKKE_RU\uninstall.cmd`, либо `NIKKE_RU_Online_Setup.exe --restore`;
+- оригинальный `sqlite3.dll` возвращается из бэкапа, добавленные `sqlite3_orig.dll`, `sqlite_proxy.ini`, `db` и служебные файлы удаляются.
+
+**Важно:**
+
+- Windows 10/11 x64, установленная PC-версия NIKKE; перед запуском игра и лаунчер должны быть закрыты;
+- после обновления игры просто запустите установщик заново — базы пересоберутся под новые файлы;
+- если игра установлена в защищённую папку (например, `Program Files`), запустите EXE от имени администратора;
+- **риск:** подмена `sqlite3.dll` меняет окружение онлайн-клиента. Это может нарушать пользовательское соглашение и правила игры (включая античит), возможен бан аккаунта. Используйте только на свой страх и риск. Проект некоммерческий, не аффилирован с Shift Up Corp. / Proxima Beta; по требованию правообладателя материалы будут удалены;
+- сборка EXE из исходников: `powershell -ExecutionPolicy Bypass -File online\build_exe.ps1` (нужны Python 3.10+, `pip install pyinstaller pycryptodome`).
 
 ## Что внутри
 
@@ -32,6 +62,8 @@
 - глоссарий имён и терминов: `data/glossary_ru.tsv`.
 
 ## Как применить
+
+Ниже — офлайн-патч файлов (собирает модифицированные `.lsc`/`.lss` для локального/приватного сервера). Для официального онлайн-клиента используйте [онлайн-установщик](#онлайн-установщик-для-pc-клиента-windows).
 
 Нужны Python 3.10+ и `pycryptodome` (`pip install pycryptodome`), а также собственная установленная копия NIKKE PC 153.6.10.
 
@@ -72,7 +104,9 @@ python tools/apply_translation.py --game-dir "C:\NIKKE" --out-dir build
 
 **NIKKE Russian translation / RU localization for GODDESS OF VICTORY: NIKKE (PC 153.6.10).** Full Russian text dataset: 605,427 EN rows across 33 `Locale_*` tables (459,609 unique strings; 571,943 translated rows) plus Russian search aliases/keywords and AppInfo — story, UI, characters, skills, events, items and system messages. `data/nikke_ru.jsonl.gz` stores `{"table","key","en_sha256","ru"}` (no original English text, only SHA-256 hashes); `data/nikke_extra.jsonl.gz` adds search aliases/keywords and AppInfo. `tools/apply_translation.py` decrypts NKDB `.lsc`/`.lss` containers from your own clean game copy, verifies EN hashes, updates the `en` column, inserts Russian search aliases/keywords and re-encrypts/verifies the files into `build/`.
 
-Looking for a *NIKKE русский перевод / русификатор NIKKE / Nikke RU patch*? Download the latest release. No game files, `.nds` signature bypass or anti-cheat bypass are included; modified tables target local/offline loaders or private-server setups that accept unsigned localization files. Not affiliated with Shift Up Corp. / Proxima Beta.
+**One-click online installer (Windows x64):** download `NIKKE_RU_Online_Setup.exe` and `SHA256SUMS.txt` from the latest release, close the game and launcher, and run the EXE. It finds your game folder, builds the 36 Russian SQLite databases locally from your own game files (verifying `en_sha256`), backs up the original `sqlite3.dll`, installs the clean-room MIT proxy (`online/proxy/`, all 285 exports/ordinals compatible) and stores its working files in `%LOCALAPPDATA%\NIKKE_RU`. Select English in the game settings. Run the installer again and choose delete, or run `%LOCALAPPDATA%\NIKKE_RU\uninstall.cmd`, to restore the original DLL. No game files or prebuilt databases are included in the repository or EXE. Build the installer with `powershell -ExecutionPolicy Bypass -File online\build_exe.ps1`. **Warning:** replacing `sqlite3.dll` modifies the online client environment, may violate the game's ToS/anti-cheat rules and risks account suspension; use at your own risk. Non-commercial fan project, not affiliated with Shift Up Corp. / Proxima Beta; materials will be removed on rights holder request.
+
+Looking for a *NIKKE русский перевод / русификатор NIKKE / Nikke RU patch*? Download the latest release. No `.nds` signature bypass or anti-cheat bypass are included; modified tables target local/offline loaders or private-server setups that accept unsigned localization files. Not affiliated with Shift Up Corp. / Proxima Beta.
 
 ## Благодарности
 

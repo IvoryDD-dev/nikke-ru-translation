@@ -13,9 +13,21 @@ files, signatures or anti-cheat bypasses. Russian translations in data/ are
 provided "as is" for personal, non-commercial use. Original English text is
 referenced only by SHA-256 hashes in the public dataset.
 
-Tools under tools/ are licensed under the MIT License (see LICENSE).
+Tools under tools/ and online/ (including the installer and the clean-room
+sqlite3 proxy) are licensed under the MIT License (see LICENSE). The proxy
+contains no code from SQLite or third-party proxies and operates only on the
+user's own original sqlite3.dll at runtime. The installer builds Russian
+databases locally from the user's own game copy; no prebuilt databases are
+distributed and signed game data files (.lsc/.lss/.ndb) are not modified (only
+sqlite3.dll is replaced, with a backup of the original).
 
 Third-party credits:
 - tools/nkdb.py is adapted from kraskaff/Nikkerus tools/nkdb.py
   (MIT License, Copyright (c) 2026 NIKKE RU contributors).
 - NKDB container format research belongs to the NIKKE modding community.
+
+Online installer / proxy risks: replacing sqlite3.dll changes the online
+client environment, may violate the game's terms of service / anti-cheat
+rules, and may result in account suspension. Use at your own risk; this is a
+non-commercial fan project, not affiliated with or endorsed by Shift Up Corp.
+/ Proxima Beta. Materials will be removed upon request of the rights holder.
