@@ -9,8 +9,8 @@
   "file": "nikke_ru.jsonl.gz",
   "format": "{\"table\",\"key\",\"en_sha256\",\"ru\"}",
   "rows": 571943,
-  "size": 38820316,
-  "sha256": "c5d8a730c2c4b98c8b235c2a94a177f27268cd7e9ec2ab334e541d79acef177a",
+  "size": 38819650,
+  "sha256": "3c9c1e756645b8043cbd273d4387079e86ae375e0127b7368edc333270d6abc7",
   "tables": {
    "Locale_BeforeInstall": 500,
    "Locale_Bgm": 184,
@@ -115,26 +115,26 @@
    "Locale_Character": {
     "rows_translated": 17031,
     "output": "build\\saus\\raw\\aa26f529de367214fc34e2103d1c9256.lsc",
-    "output_size": 6800072,
-    "output_sha256": "96febda8b8cf1e63753d61775687c9efe7b10d8fb8d88b55016849cecd3547c2"
+    "output_size": 6800014,
+    "output_sha256": "a9de185168daa21e2261b85c8483f9814ee63498575f689c9e0966e560295e80"
    },
    "Locale_CharacterCostume": {
     "rows_translated": 418,
     "output": "build\\saus\\raw\\3b1619df124ac65da701b57cfe72c49e.lsc",
-    "output_size": 91445,
-    "output_sha256": "b569864fa892d71cf606cff1dde9bb744d92873601228032b12bd2610e537597"
+    "output_size": 91435,
+    "output_sha256": "1bf9a6a0f449325ec14245b5667e45e9e0a7712414fff54e78e82db16608092d"
    },
    "Locale_Counseling": {
     "rows_translated": 44577,
     "output": "build\\saus\\raw\\b898242d41d7fec71c5e6eddb44096ab.lsc",
-    "output_size": 15085617,
-    "output_sha256": "2a38b402cb0a1aef9f1695c4b9b255d883bd45b43dd6327e59dfe5a885da58f7"
+    "output_size": 15085487,
+    "output_sha256": "aff404cb6b8ae890f170c42c40f9b217fee7fbe8c55d80c1bb285b95a187db1a"
    },
    "Locale_DaveSystem": {
     "rows_translated": 1092,
     "output": "build\\saus\\raw\\203bc936c503ab853b48702fd0ec8e5b.lss",
     "output_size": 794624,
-    "output_sha256": "ff629f3ee8fbb2c3b181cd94590e6dcc79fdce72932fc45219018af6cab93cc4"
+    "output_sha256": "6311f0287983e90c578bdd0d3b79255d3d9ee935f9326d51ca928054df29d1f2"
    },
    "Locale_Dispatch2": {
     "rows_translated": 44,
@@ -145,26 +145,26 @@
    "Locale_EvaSystem": {
     "rows_translated": 306,
     "output": "build\\saus\\raw\\56d8b0b3fadb3c4668d637ca8cb457a7.lsc",
-    "output_size": 121360,
-    "output_sha256": "eb2420834bfb73195643333ba5cfa987539fc014b29dcc8d964bd239975ebce3"
+    "output_size": 121361,
+    "output_sha256": "7a793d616455cfe3b47a9c3840ed4be4147c7cfddce00166e2b5be0c63b31650"
    },
    "Locale_Event": {
     "rows_translated": 10442,
     "output": "build\\saus\\raw\\413a02240f36a1486c9b91c442a8e791.lsc",
-    "output_size": 4542745,
-    "output_sha256": "9182a12a6fe89bed677c78287ffc90589fb724dd03f65816dfc13357fb259a00"
+    "output_size": 4544956,
+    "output_sha256": "a0ea7abce6d0a3a453d1f8010f22608ca6d8464caa033b706a87b449477aefa4"
    },
    "Locale_InAppShopProduct": {
     "rows_translated": 363,
     "output": "build\\saus\\raw\\f8daddb00fd29e82d5241cab6dbd27f3.lsc",
-    "output_size": 126311,
-    "output_sha256": "058703cdc571a0cac7a48c46e85e6a1705c48f7ea94d557b539148f8003226fa"
+    "output_size": 126310,
+    "output_sha256": "cf846c761d37e0d39385c77d0076b37a4a7eed42bbf146e5a44f6bc11a014c67"
    },
    "Locale_Item": {
     "rows_translated": 2151,
     "output": "build\\saus\\raw\\a68baf26f2a0b662d310fb9ce96e03e3.lsc",
-    "output_size": 1677020,
-    "output_sha256": "e301c695ec339e98fa787a480d0cb60a312eb02328a5015add871e3fe42c2e13"
+    "output_size": 1677026,
+    "output_sha256": "7137ddf09e6be245fdd04505e82730ac2fd4035165e70154de3de681b32c9076"
    },
    "Locale_LiveWallpaper": {
     "rows_translated": 951,
@@ -181,14 +181,14 @@
    "Locale_MainQuest": {
     "rows_translated": 1569,
     "output": "build\\saus\\raw\\a8466e2f94f83002cd1a9868c05e6030.lsc",
-    "output_size": 199387,
-    "output_sha256": "9e270643c25ec9d216bfb1dcd6fdb23157e0f756e877d4308c58479cfb5dcf4d"
+    "output_size": 199379,
+    "output_sha256": "d3cc5ed567068de62225bab897b0f3fdf4cff7a95618cd88a15be8fbb4393a41"
    },
    "Locale_MainScenario": {
     "rows_translated": 155273,
     "output": "build\\saus\\raw\\1a64180da1c22c77c847e0fb91353856.lsc",
-    "output_size": 55624225,
-    "output_sha256": "dd43927de41541e49e8ffa149407705bb27f8e4664f46c28788287fd662de8ef"
+    "output_size": 55624333,
+    "output_sha256": "3a0acb569bde950250df7b0ebf319a9e33c7c58acb80860c623bdb08ee4d643d"
    },
    "Locale_Memorial": {
     "rows_translated": 644,
@@ -205,8 +205,8 @@
    "Locale_NikkeEpisode": {
     "rows_translated": 106057,
     "output": "build\\saus\\raw\\3eb6616301b8f2113daab67a74d3c51d.lsc",
-    "output_size": 35154374,
-    "output_sha256": "9f26e894c9dfcba015549c938233bd80a85d9a1743ae0a3dba402f924c820cf5"
+    "output_size": 35154288,
+    "output_sha256": "ba2bc0a9eabe7f09da638a4a4a279ae8284f87c8bac535b252708b6cf7836342"
    },
    "Locale_Outpost": {
     "rows_translated": 259,
@@ -217,8 +217,8 @@
    "Locale_Profile": {
     "rows_translated": 2505,
     "output": "build\\saus\\raw\\700b94c875cc72040d83550c7083660c.lsc",
-    "output_size": 694598,
-    "output_sha256": "716886cf0fb6f5be0dbfec653affc2b09f36732d4a49eb0e29172ffc1c98150f"
+    "output_size": 694608,
+    "output_sha256": "20cf4400e493b7d8353a8ba2e7955c896ef7129ba67df3c8c2e745fedf810890"
    },
    "Locale_Protocol_Error": {
     "rows_translated": 203,
@@ -253,20 +253,20 @@
    "Locale_SubScenario": {
     "rows_translated": 121022,
     "output": "build\\saus\\raw\\dd8c72335e927ee9e7470722d8dfedd6.lsc",
-    "output_size": 40847781,
-    "output_sha256": "8abbc925e5b968c36efab014dcaf53b3d5c9cd2841be0aff48cab60e8a95495d"
+    "output_size": 40847682,
+    "output_sha256": "a8650be499ca1057be13244a5efcbd88ae49e5970b5694e32b83a8daf4c6a34f"
    },
    "Locale_SuddenMessage": {
     "rows_translated": 37555,
     "output": "build\\saus\\raw\\485a4e5a5cc5c52c07946cb7473b9c54.lsc",
-    "output_size": 10091417,
-    "output_sha256": "8449d427492bcc4d4aef23ffb49947f28211f997d7e2dd5d5680ddfef76be684"
+    "output_size": 10091399,
+    "output_sha256": "59d65f3d0221abecd151b074a9674652727430a03a4d72c6ab36ec4efe04164a"
    },
    "Locale_SuddenStory": {
     "rows_translated": 31332,
     "output": "build\\saus\\raw\\881c640344c848ac3f4ec2962aaa07c4.lsc",
-    "output_size": 10133403,
-    "output_sha256": "ad14feaa5891b268b8440c060860e2ce79acdaae1b953675b937f3cf77ca0a4b"
+    "output_size": 10133630,
+    "output_sha256": "146adeace249a3d980bd4e1ec7aa4251611e41bd8935558c36ed7156fbfd5527"
    },
    "Locale_Surface": {
     "rows_translated": 371,
@@ -283,8 +283,8 @@
    "Locale_System": {
     "rows_translated": 10979,
     "output": "build\\saus\\raw\\bd1ffc09082ff992536b1abdcc739d61.lsc",
-    "output_size": 3468667,
-    "output_sha256": "4a5decc9c3fd2450b9312df22061721136d0aefe0e45711a0f7de9ae6313396d"
+    "output_size": 3468512,
+    "output_sha256": "09fec2239d82219329d9eb1f0c0cbb2aee9b754c7c0a3f3b0613ed38ddbfc66a"
    },
    "Locale_Trigger": {
     "rows_translated": 1710,
@@ -306,9 +306,9 @@
   "No .nds signature bypass or anti-cheat bypass is included; modified tables need a loader that accepts unsigned files.",
   "SQLCipher-like keys and game files are not included."
  ],
- "revision": "v1.3.1",
+ "revision": "v1.3.2",
  "qa_pass": {
-  "revision": "v1.3.1",
+  "revision": "v1.3.2",
   "date": "2026-12-24",
   "tool": "tools/qa_translation.py",
   "rows_changed_v11": 944,
@@ -316,7 +316,8 @@
   "ark_city_rows": 4835,
   "atk_unified_rows": 114,
   "canonicalization_rows": 3798,
-  "notes": "v1.3: canonical names and terms (Snow White=Белоснежка, Red Hood=Ред Худ, Eden=Эдем, Scarlet=Скарлет, Blanc=Блан, Noir=Нуар, Alice=Алиса, Little Mermaid=Русалочка, Snow Crane=Сноу Крейн, Noise=Нойз, Helm=Хелм, Liter=Литер, Marian=Мариан, Jackal=Джекал, Maid Cafe=Кафе горничных, Champion Arena=Арена Чемпионов, Harmony Cube=Куб Гармонии, Coin Rush=Монетный Раш, Pilgrim Tower=Башня Пилигрима, Missilis=Миссилис/Миссилис Индастри, Tetra=Тетра/Тетра Лайн, Latin character names -> Cyrillic). EN hashes unchanged. v1.3.1: Milk (character) => Милк instead of Молоко (incl. speaker name Locale_Character/141_name); Sugar (character) => Шугар instead of Сахар; literal milk/sugar left unchanged.",
-  "milk_sugar_rows": 182
+  "notes": "v1.3: canonical names and terms (Snow White=Белоснежка, Red Hood=Ред Худ, Eden=Эдем, Scarlet=Скарлет, Blanc=Блан, Noir=Нуар, Alice=Алиса, Little Mermaid=Русалочка, Snow Crane=Сноу Крейн, Noise=Нойз, Helm=Хелм, Liter=Литер, Marian=Мариан, Jackal=Джекал, Maid Cafe=Кафе горничных, Champion Arena=Арена Чемпионов, Harmony Cube=Куб Гармонии, Coin Rush=Монетный Раш, Pilgrim Tower=Башня Пилигрима, Missilis=Миссилис/Миссилис Индастри, Tetra=Тетра/Тетра Лайн, Latin character names -> Cyrillic). EN hashes unchanged. v1.3.1: Milk (character) => Милк instead of Молоко (incl. speaker name Locale_Character/141_name); Sugar (character) => Шугар instead of Сахар; literal milk/sugar left unchanged. v1.3.2: full main-character name audit — literal translations replaced by canonical names (Viper=Вайпер, Helm=Хелм, Privaty=Привати, Rupee=Рупи, Dolla=Долла, Novel=Новел, Maiden=Мейден, Mast=Маст, Anchor=Анкер, Guilty=Гилти, Sin=Син, Mint=Минт, Bready=Бреди, Crust=Краст, Label=Лейбл, Tove=Тове, Takina=Такина, Liter=Литер etc.; E.H. instead of У.Я.).",
+  "milk_sugar_rows": 182,
+  "character_name_fixes": 566
  }
 }
