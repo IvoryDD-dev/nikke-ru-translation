@@ -1,291 +1,319 @@
 {
-  "project": "NIKKE RU",
-  "version": "v1",
-  "game": "GODDESS OF VICTORY: NIKKE (PC)",
-  "game_version": "153.6.10",
-  "source_language": "EN",
-  "generated_at": "2026-12-23",
-  "dataset": {
-    "file": "nikke_ru.jsonl.gz",
-    "format": "{\"table\",\"key\",\"en_sha256\",\"ru\"}",
-    "rows": 571943,
-    "size": 37924172,
-    "sha256": "614d5ca4fa7c3fe9e34642397567010b154d717ae8ba212a993fb7bf28f94af1",
-    "tables": {
-      "Locale_BeforeInstall": 500,
-      "Locale_Bgm": 184,
-      "Locale_Character": 17031,
-      "Locale_CharacterCostume": 418,
-      "Locale_Counseling": 44577,
-      "Locale_DaveSystem": 1092,
-      "Locale_Dispatch2": 44,
-      "Locale_EvaSystem": 306,
-      "Locale_Event": 10442,
-      "Locale_InAppShopProduct": 363,
-      "Locale_Item": 2151,
-      "Locale_LiveWallpaper": 951,
-      "Locale_Lycoris": 201,
-      "Locale_MainQuest": 1569,
-      "Locale_MainScenario": 155273,
-      "Locale_Memorial": 644,
-      "Locale_Monster": 3160,
-      "Locale_NikkeEpisode": 106057,
-      "Locale_Outpost": 259,
-      "Locale_Profile": 2505,
-      "Locale_Protocol_Error": 203,
-      "Locale_SideStory": 10428,
-      "Locale_Skill": 3566,
-      "Locale_Stage": 5419,
-      "Locale_SubQuest": 654,
-      "Locale_SubScenario": 121022,
-      "Locale_SuddenMessage": 37555,
-      "Locale_SuddenStory": 31332,
-      "Locale_Surface": 371,
-      "Locale_SurfaceSkill": 118,
-      "Locale_System": 10979,
-      "Locale_Trigger": 1710,
-      "Locale_Tutorial": 859
-    }
+ "project": "NIKKE RU",
+ "version": "v1",
+ "game": "GODDESS OF VICTORY: NIKKE (PC)",
+ "game_version": "153.6.10",
+ "source_language": "EN",
+ "generated_at": "2026-12-24",
+ "dataset": {
+  "file": "nikke_ru.jsonl.gz",
+  "format": "{\"table\",\"key\",\"en_sha256\",\"ru\"}",
+  "rows": 571943,
+  "size": 38831567,
+  "sha256": "dfa75d9fdca199e6481fdc24ad071b3a9def527fcfd13c10b1c3d5edf6a8a7e4",
+  "tables": {
+   "Locale_BeforeInstall": 500,
+   "Locale_Bgm": 184,
+   "Locale_Character": 17031,
+   "Locale_CharacterCostume": 418,
+   "Locale_Counseling": 44577,
+   "Locale_DaveSystem": 1092,
+   "Locale_Dispatch2": 44,
+   "Locale_EvaSystem": 306,
+   "Locale_Event": 10442,
+   "Locale_InAppShopProduct": 363,
+   "Locale_Item": 2151,
+   "Locale_LiveWallpaper": 951,
+   "Locale_Lycoris": 201,
+   "Locale_MainQuest": 1569,
+   "Locale_MainScenario": 155273,
+   "Locale_Memorial": 644,
+   "Locale_Monster": 3160,
+   "Locale_NikkeEpisode": 106057,
+   "Locale_Outpost": 259,
+   "Locale_Profile": 2505,
+   "Locale_Protocol_Error": 203,
+   "Locale_SideStory": 10428,
+   "Locale_Skill": 3566,
+   "Locale_Stage": 5419,
+   "Locale_SubQuest": 654,
+   "Locale_SubScenario": 121022,
+   "Locale_SuddenMessage": 37555,
+   "Locale_SuddenStory": 31332,
+   "Locale_Surface": 371,
+   "Locale_SurfaceSkill": 118,
+   "Locale_System": 10979,
+   "Locale_Trigger": 1710,
+   "Locale_Tutorial": 859
+  }
+ },
+ "source_extract": {
+  "total_en_rows": 605427,
+  "unique_en_strings": 459609
+ },
+ "extra_dataset": {
+  "file": "nikke_extra.jsonl.gz",
+  "format": "{\"table\",\"kind\",\"ru\",...} (alias resource_id / skill_keyword locale_key / appinfo key)",
+  "counts": {
+   "CharacterSearchTable_en_aliases": 263,
+   "CharacterSkillSearchTable_en_keywords": 1691,
+   "AppInfo_rows": 7
   },
-  "source_extract": {
-    "total_en_rows": 605427,
-    "unique_en_strings": 459609
-  },
-  "extra_dataset": {
-    "file": "nikke_extra.jsonl.gz",
-    "format": "{\"table\",\"kind\",\"ru\",...} (alias resource_id / skill_keyword locale_key / appinfo key)",
-    "counts": {
-      "CharacterSearchTable_en_aliases": 263,
-      "CharacterSkillSearchTable_en_keywords": 1691,
-      "AppInfo_rows": 7
-    },
-    "size": 55454,
-    "sha256": "443677424e7976d41a53bca5d9940f91b1dee298267da9c946358750c40071e5"
-  },
-  "accepted": {
-    "unique_strings": 458612,
-    "reasons": {
-      "ok": 457809,
-      "preserve_untranslated_line": 410,
-      "nontext_preserve": 418,
-      "preserve_no_cyr": 169,
-      "ok_latin": 10,
-      "qa_fix": 160,
-      "qa_repair": 412,
-      "ok_short": 128,
-      "ok_no_cyr": 32,
-      "ok_untranslated_line": 34,
-      "manual": 10,
-      "ok_newline": 17
-    }
-  },
-  "staged_build": {
-    "rows_translated": 571943,
-    "tables": {
-      "Locale_BeforeInstall": {
-        "rows_translated": 500,
-        "output": "build\\lss\\Locale_BeforeInstall.lsc",
-        "output_size": 110119,
-        "output_sha256": "7e1df0b247b0ed93fbf32a141f3a9c660a1c5f11fa040c0c310c01e4b15fa395"
-      },
-      "Locale_Bgm": {
-        "rows_translated": 184,
-        "output": "build\\saus\\raw\\e955580a321920581e6a2f89537b35d8.lsc",
-        "output_size": 33109,
-        "output_sha256": "dbbfc1350bf699f6cc8703d769ce678da571d36db560620d1790f4f115e43ba2"
-      },
-      "Locale_Character": {
-        "rows_translated": 17031,
-        "output": "build\\saus\\raw\\aa26f529de367214fc34e2103d1c9256.lsc",
-        "output_size": 6800163,
-        "output_sha256": "8a24d4bb368ab6b92a89d62688aa7a4f0040aa2f260b585b703e66a8fba55cb8"
-      },
-      "Locale_CharacterCostume": {
-        "rows_translated": 418,
-        "output": "build\\saus\\raw\\3b1619df124ac65da701b57cfe72c49e.lsc",
-        "output_size": 91456,
-        "output_sha256": "69d495e968d7f83754b51a43ee08f9f6bae802588b93caa553e9d95543e479cb"
-      },
-      "Locale_Counseling": {
-        "rows_translated": 44577,
-        "output": "build\\saus\\raw\\b898242d41d7fec71c5e6eddb44096ab.lsc",
-        "output_size": 15087760,
-        "output_sha256": "78d8a5a1cfde357b4dd5626646ad9035454dc7fba104e93210970ad0c06e9099"
-      },
-      "Locale_DaveSystem": {
-        "rows_translated": 1092,
-        "output": "build\\saus\\raw\\203bc936c503ab853b48702fd0ec8e5b.lss",
-        "output_size": 794624,
-        "output_sha256": "7c3037828b7ae4a051b2c492e930d78b883820ff24b4c3a1dfc43dc40104dcbe"
-      },
-      "Locale_Dispatch2": {
-        "rows_translated": 44,
-        "output": "build\\saus\\raw\\0b5699900bc1a6294bc62e80c9fb0ef1.lsc",
-        "output_size": 5353,
-        "output_sha256": "931edddbed114d4aa3f24e16a85c6f4e956eb62b94d38fc868006a52c8d652b7"
-      },
-      "Locale_EvaSystem": {
-        "rows_translated": 306,
-        "output": "build\\saus\\raw\\56d8b0b3fadb3c4668d637ca8cb457a7.lsc",
-        "output_size": 121360,
-        "output_sha256": "06a2345686bf89950c4a5d43e7484d0891ec29a6d8c9efaf9a9a2efc6ac5ff5c"
-      },
-      "Locale_Event": {
-        "rows_translated": 10442,
-        "output": "build\\saus\\raw\\413a02240f36a1486c9b91c442a8e791.lsc",
-        "output_size": 4542526,
-        "output_sha256": "2c6307aa19997c84bd0b0c348c9e4867ab7f1fa22beced4a0c12b59af26325bf"
-      },
-      "Locale_InAppShopProduct": {
-        "rows_translated": 363,
-        "output": "build\\saus\\raw\\f8daddb00fd29e82d5241cab6dbd27f3.lsc",
-        "output_size": 126206,
-        "output_sha256": "c347476e98fdb591af1f745fe07e0c488aab0b4d859f3da24f5374bdd0546743"
-      },
-      "Locale_Item": {
-        "rows_translated": 2151,
-        "output": "build\\saus\\raw\\a68baf26f2a0b662d310fb9ce96e03e3.lsc",
-        "output_size": 1674061,
-        "output_sha256": "94618e0b3591f8549888465690943e39bb5e4148f4509a8718cced434b526dd6"
-      },
-      "Locale_LiveWallpaper": {
-        "rows_translated": 951,
-        "output": "build\\saus\\raw\\a7271206704fc335ffa9b90629bc9ff4.lsc",
-        "output_size": 214391,
-        "output_sha256": "fffc40160bb653b3f9d995fb6c499d327ac23dd796c98bfe938cb98e3b694d4e"
-      },
-      "Locale_Lycoris": {
-        "rows_translated": 201,
-        "output": "build\\saus\\raw\\1d58efbd2a3854ff37aa40fd04711821.lsc",
-        "output_size": 60255,
-        "output_sha256": "73f37b65d21ef09321386c9263a99877dc8a5150c8998fd94c01096477d3c793"
-      },
-      "Locale_MainQuest": {
-        "rows_translated": 1569,
-        "output": "build\\saus\\raw\\a8466e2f94f83002cd1a9868c05e6030.lsc",
-        "output_size": 199344,
-        "output_sha256": "1988fe9e5b22db2b53fb94e9aa478f157f85929ee61a1e2dedcf16c60c44757b"
-      },
-      "Locale_MainScenario": {
-        "rows_translated": 155273,
-        "output": "build\\saus\\raw\\1a64180da1c22c77c847e0fb91353856.lsc",
-        "output_size": 55623574,
-        "output_sha256": "864f507811899454a7b4dc0be3a5c9963b0226fae3e3b0aecedadeb4c12bb457"
-      },
-      "Locale_Memorial": {
-        "rows_translated": 644,
-        "output": "build\\saus\\raw\\435bc5ff46b020b188e223609dd56e3a.lsc",
-        "output_size": 830061,
-        "output_sha256": "1986cb95e5de3c0873effb9dce802d63b1f34591a49a0de565b0625bb49a5325"
-      },
-      "Locale_Monster": {
-        "rows_translated": 3160,
-        "output": "build\\saus\\raw\\9fbee474f59fd3e1ed47003e4691a198.lsc",
-        "output_size": 265588,
-        "output_sha256": "596889b0342af59cb6ea7ef02f2cd2b50f75a07b6dddf76be3cc06b95fe312b7"
-      },
-      "Locale_NikkeEpisode": {
-        "rows_translated": 106057,
-        "output": "build\\saus\\raw\\3eb6616301b8f2113daab67a74d3c51d.lsc",
-        "output_size": 35150465,
-        "output_sha256": "d0399c76a0b5912f47150be9f6b7e567f125d21c548d0b36630a6037d618ccae"
-      },
-      "Locale_Outpost": {
-        "rows_translated": 259,
-        "output": "build\\saus\\raw\\fb07670d40a796b1af97fb23bd98b7d8.lsc",
-        "output_size": 57512,
-        "output_sha256": "812fb2da05751c83822b24f98ec6d5e1ac37577c74af18625921ee9e12f16237"
-      },
-      "Locale_Profile": {
-        "rows_translated": 2505,
-        "output": "build\\saus\\raw\\700b94c875cc72040d83550c7083660c.lsc",
-        "output_size": 693877,
-        "output_sha256": "10ce8dd19a456823a4227dad89f36620be381bfe4f48c60ad276444097271be9"
-      },
-      "Locale_Protocol_Error": {
-        "rows_translated": 203,
-        "output": "build\\lss\\Locale_Protocol_Error.lsc",
-        "output_size": 59813,
-        "output_sha256": "49d791075612fa8051b9a2d28770dc32e90072cc42577f3b5cb67a72a4eeae9c"
-      },
-      "Locale_SideStory": {
-        "rows_translated": 10428,
-        "output": "build\\saus\\raw\\e00cbcb98a07f8ec6b41bdefe78b2970.lsc",
-        "output_size": 3503124,
-        "output_sha256": "1266d70d564d2c266f13a11e9e24c4ce5d3c102ff8832fe048510630ee0b4f13"
-      },
-      "Locale_Skill": {
-        "rows_translated": 3566,
-        "output": "build\\saus\\raw\\15d4e6bbc7bd4675bd6d89c674bc67a1.lsc",
-        "output_size": 2758220,
-        "output_sha256": "1bd9d4a932a681323a85d03b393ef64125c172ae3f7dad5bbdf8fb15a58a2f2b"
-      },
-      "Locale_Stage": {
-        "rows_translated": 5419,
-        "output": "build\\saus\\raw\\ddcb791ade90bd968aa8928deda4e346.lsc",
-        "output_size": 238768,
-        "output_sha256": "d6e92352f2b199a231681e30a025d2b3e410019a600a8800f39bfbc59a6f30df"
-      },
-      "Locale_SubQuest": {
-        "rows_translated": 654,
-        "output": "build\\saus\\raw\\cb0fe417bc9c3286df235dd29ee87d19.lsc",
-        "output_size": 128573,
-        "output_sha256": "614fb067f2f7bc3fe85cad3d841c6023ffbebf575b9037eb1b9b48a778a33f3d"
-      },
-      "Locale_SubScenario": {
-        "rows_translated": 121022,
-        "output": "build\\saus\\raw\\dd8c72335e927ee9e7470722d8dfedd6.lsc",
-        "output_size": 40849648,
-        "output_sha256": "b30d245adb71e4cb0a4ebf026424cc73278d123c1a54d969ff390517fc054b25"
-      },
-      "Locale_SuddenMessage": {
-        "rows_translated": 37555,
-        "output": "build\\saus\\raw\\485a4e5a5cc5c52c07946cb7473b9c54.lsc",
-        "output_size": 10092803,
-        "output_sha256": "afacfe7c62ca02a7b35cf5d80a14c2f21b667149a0fb7340c424f281d6f1cfe6"
-      },
-      "Locale_SuddenStory": {
-        "rows_translated": 31332,
-        "output": "build\\saus\\raw\\881c640344c848ac3f4ec2962aaa07c4.lsc",
-        "output_size": 10133068,
-        "output_sha256": "9fad689ab3354b3753563197be8a699c3297c05d1739c2c83752a5da9794b937"
-      },
-      "Locale_Surface": {
-        "rows_translated": 371,
-        "output": "build\\saus\\raw\\afd7b3ec4b47db237e623682e11eea98.lsc",
-        "output_size": 120390,
-        "output_sha256": "e4eb065f3773864020c6fec8d23fc47093cfe966e551c6d3e88e8d78aac233e3"
-      },
-      "Locale_SurfaceSkill": {
-        "rows_translated": 118,
-        "output": "build\\saus\\raw\\f222d7bcd090cb01b4b95e1f643ded12.lsc",
-        "output_size": 54499,
-        "output_sha256": "5fc0d32e92a6305ad7e37b8564ec20563f92db2ec41d6c5de39267790e3ed2ba"
-      },
-      "Locale_System": {
-        "rows_translated": 10979,
-        "output": "build\\saus\\raw\\bd1ffc09082ff992536b1abdcc739d61.lsc",
-        "output_size": 3468122,
-        "output_sha256": "75921a286f65a0ebb1aaf85f0eb046e6912dad69747a107735106fd5b7ba4e87"
-      },
-      "Locale_Trigger": {
-        "rows_translated": 1710,
-        "output": "build\\saus\\raw\\5bb2e2585bb8860ceae3bb88c306b1f7.lsc",
-        "output_size": 222994,
-        "output_sha256": "dd7e62db14a02075275fd8e876877deff171adfb859c4ae2f1164a836b8b8bb4"
-      },
-      "Locale_Tutorial": {
-        "rows_translated": 859,
-        "output": "build\\saus\\raw\\3961b9b7c66b0736a530fa8bd4a3186f.lsc",
-        "output_size": 390574,
-        "output_sha256": "e9b0f5b6a9cb1922e1bb8fb4d59072a1dcc2ad8e292ac09dd77b08330014653c"
-      }
-    }
-  },
-  "notes": [
-    "Dataset stores no original English text; only SHA-256 hashes of original EN strings.",
-    "apply_translation.py decrypts NKDB Locale_*.lsc/.lss from your own game, verifies EN hashes and re-encrypts.",
-    "No .nds signature bypass or anti-cheat bypass is included; modified tables need a loader that accepts unsigned files.",
-    "SQLCipher-like keys and game files are not included."
-  ]
+  "size": 55454,
+  "sha256": "443677424e7976d41a53bca5d9940f91b1dee298267da9c946358750c40071e5"
+ },
+ "accepted": {
+  "unique_strings": 458612,
+  "reasons": {
+   "ok": 457809,
+   "preserve_untranslated_line": 410,
+   "nontext_preserve": 418,
+   "preserve_no_cyr": 169,
+   "ok_latin": 10,
+   "qa_fix": 160,
+   "qa_repair": 412,
+   "ok_short": 128,
+   "ok_no_cyr": 32,
+   "ok_untranslated_line": 34,
+   "manual": 10,
+   "ok_newline": 17
+  }
+ },
+ "staged_build": {
+  "rows_translated": 571950,
+  "tables": {
+   "AppInfo": {
+    "rows_translated": 7,
+    "output": "build\\lss\\AppInfo.lsc",
+    "output_size": 2967,
+    "output_sha256": "4c2c7f03aa0fb87d825a4b6ac662ee3144d6a5331cb41831d5b951ebf8b069f5"
+   },
+   "CharacterSearchTable_en": {
+    "rows_translated": 0,
+    "output": "build\\saus\\raw\\9405c24796b4214d892594f34796ff9e.lsc",
+    "output_size": 11101,
+    "output_sha256": "7f3c9228fdc9e85d74dad6690e7d639299796a03bfdc913865aefdf0e5b47070"
+   },
+   "CharacterSkillSearchTable_en": {
+    "rows_translated": 0,
+    "output": "build\\saus\\raw\\955a0a5f38b25397b19cafddc415860d.lsc",
+    "output_size": 177707,
+    "output_sha256": "bac71b122a54edde842f704056d24a5c0e6b2aa2e4e78173ab1fc729c2f6b379"
+   },
+   "Locale_BeforeInstall": {
+    "rows_translated": 500,
+    "output": "build\\lss\\Locale_BeforeInstall.lsc",
+    "output_size": 110173,
+    "output_sha256": "e553fefed698d1f75931a86d2b4828e6660efb43bbadd104e88597aaeaeb398e"
+   },
+   "Locale_Bgm": {
+    "rows_translated": 184,
+    "output": "build\\saus\\raw\\e955580a321920581e6a2f89537b35d8.lsc",
+    "output_size": 33110,
+    "output_sha256": "e1ba3b3041d7d7b7577db1aadcbf36b9cd78c731a7c32dabdeeaf45bd167048f"
+   },
+   "Locale_Character": {
+    "rows_translated": 17031,
+    "output": "build\\saus\\raw\\aa26f529de367214fc34e2103d1c9256.lsc",
+    "output_size": 6800485,
+    "output_sha256": "d61762b962a23e06b8e4fb965d7e7c6d8e0ee7febfe52f0b612eb172a3fea308"
+   },
+   "Locale_CharacterCostume": {
+    "rows_translated": 418,
+    "output": "build\\saus\\raw\\3b1619df124ac65da701b57cfe72c49e.lsc",
+    "output_size": 91457,
+    "output_sha256": "b201f527863091caa1effbb8b04a86cd133301bc6c868a0c29eab39a7c01819f"
+   },
+   "Locale_Counseling": {
+    "rows_translated": 44577,
+    "output": "build\\saus\\raw\\b898242d41d7fec71c5e6eddb44096ab.lsc",
+    "output_size": 15088696,
+    "output_sha256": "906f758e518cd6ee1cdc5e0694686b0d150c7f956a64f8f102c6840f73d0292e"
+   },
+   "Locale_DaveSystem": {
+    "rows_translated": 1092,
+    "output": "build\\saus\\raw\\203bc936c503ab853b48702fd0ec8e5b.lss",
+    "output_size": 794624,
+    "output_sha256": "56c019d3b873d8d9d9ff6715fba84c9c92f836ed38be36d77a6a2c8795112de0"
+   },
+   "Locale_Dispatch2": {
+    "rows_translated": 44,
+    "output": "build\\saus\\raw\\0b5699900bc1a6294bc62e80c9fb0ef1.lsc",
+    "output_size": 5355,
+    "output_sha256": "0e65058dbf7080737fb3fa863d87d9af32a205dedeb6f78a83a7c8d474837b6b"
+   },
+   "Locale_EvaSystem": {
+    "rows_translated": 306,
+    "output": "build\\saus\\raw\\56d8b0b3fadb3c4668d637ca8cb457a7.lsc",
+    "output_size": 121365,
+    "output_sha256": "5bc87b71453c55aa22eec23eaafefc9e65777e91d8bc84fe845cf61f9fec9399"
+   },
+   "Locale_Event": {
+    "rows_translated": 10442,
+    "output": "build\\saus\\raw\\413a02240f36a1486c9b91c442a8e791.lsc",
+    "output_size": 4542875,
+    "output_sha256": "a96186375e12c50d8c9b7cce67ff2cc4f55a49f3cd9209978754cfd0c8be3eae"
+   },
+   "Locale_InAppShopProduct": {
+    "rows_translated": 363,
+    "output": "build\\saus\\raw\\f8daddb00fd29e82d5241cab6dbd27f3.lsc",
+    "output_size": 126210,
+    "output_sha256": "b8db33c790efd605cb389625f13c3056c1387da8dcffcd1bc23ca02e40370d73"
+   },
+   "Locale_Item": {
+    "rows_translated": 2151,
+    "output": "build\\saus\\raw\\a68baf26f2a0b662d310fb9ce96e03e3.lsc",
+    "output_size": 1676893,
+    "output_sha256": "9e95d5c29d370c7b8aacd7cb7eb88dcd9d554413d5e83467ca8840e7e481c188"
+   },
+   "Locale_LiveWallpaper": {
+    "rows_translated": 951,
+    "output": "build\\saus\\raw\\a7271206704fc335ffa9b90629bc9ff4.lsc",
+    "output_size": 214408,
+    "output_sha256": "46fff1f36651aea6e41d5feffab09ad3d997979529e3cda0973f918dea751675"
+   },
+   "Locale_Lycoris": {
+    "rows_translated": 201,
+    "output": "build\\saus\\raw\\1d58efbd2a3854ff37aa40fd04711821.lsc",
+    "output_size": 60258,
+    "output_sha256": "fb1e6ea7ec2ed7a4807f9dbae8c9cccb2b6a21f0c3ecae775fc06c748afebb4a"
+   },
+   "Locale_MainQuest": {
+    "rows_translated": 1569,
+    "output": "build\\saus\\raw\\a8466e2f94f83002cd1a9868c05e6030.lsc",
+    "output_size": 199352,
+    "output_sha256": "83ada448f28b1aed386850f4c5766c55094d11b790b657d9009b545fe6895122"
+   },
+   "Locale_MainScenario": {
+    "rows_translated": 155273,
+    "output": "build\\saus\\raw\\1a64180da1c22c77c847e0fb91353856.lsc",
+    "output_size": 55628477,
+    "output_sha256": "d2b0eaae3693037d68f1f25595c12518eb1fbbdbd8424fcd208fd8a80267cd42"
+   },
+   "Locale_Memorial": {
+    "rows_translated": 644,
+    "output": "build\\saus\\raw\\435bc5ff46b020b188e223609dd56e3a.lsc",
+    "output_size": 830062,
+    "output_sha256": "03761ef40cd0936c18c768dff390efcf915dc5bf4ca5b815f517e4fc2bf54865"
+   },
+   "Locale_Monster": {
+    "rows_translated": 3160,
+    "output": "build\\saus\\raw\\9fbee474f59fd3e1ed47003e4691a198.lsc",
+    "output_size": 265607,
+    "output_sha256": "71bd1c9654fcc2cbc2df98df6d48590fd77ee0d6a11dd039fae3294e627c5ce6"
+   },
+   "Locale_NikkeEpisode": {
+    "rows_translated": 106057,
+    "output": "build\\saus\\raw\\3eb6616301b8f2113daab67a74d3c51d.lsc",
+    "output_size": 35152951,
+    "output_sha256": "7dcb669a2ce15eddea7e6f30aa46d16b0a6376b3517fe2379d5984f6f26d1bfb"
+   },
+   "Locale_Outpost": {
+    "rows_translated": 259,
+    "output": "build\\saus\\raw\\fb07670d40a796b1af97fb23bd98b7d8.lsc",
+    "output_size": 57513,
+    "output_sha256": "37ca216d3d2da0594c4f9201f4b3c8137a991982a598959af66044a1c2131c64"
+   },
+   "Locale_Profile": {
+    "rows_translated": 2505,
+    "output": "build\\saus\\raw\\700b94c875cc72040d83550c7083660c.lsc",
+    "output_size": 693874,
+    "output_sha256": "bf0efb66ee5354963b9904d3f9c39faf2039951d08198827a772b6874791164b"
+   },
+   "Locale_Protocol_Error": {
+    "rows_translated": 203,
+    "output": "build\\lss\\Locale_Protocol_Error.lsc",
+    "output_size": 59814,
+    "output_sha256": "65bbbc483d8b16109fb2234d74fab1c4be80eb521bca4e3c6a887cd649deae03"
+   },
+   "Locale_SideStory": {
+    "rows_translated": 10428,
+    "output": "build\\saus\\raw\\e00cbcb98a07f8ec6b41bdefe78b2970.lsc",
+    "output_size": 3503329,
+    "output_sha256": "3f5704d9ca1c6921e2f16a6a6e7240c1dfa49c161ffe9251c4e35a7b24a03660"
+   },
+   "Locale_Skill": {
+    "rows_translated": 3566,
+    "output": "build\\saus\\raw\\15d4e6bbc7bd4675bd6d89c674bc67a1.lsc",
+    "output_size": 2755126,
+    "output_sha256": "e87965686d38d61ace3f9a17495de55238cf591adbe9232f47daefd930455408"
+   },
+   "Locale_Stage": {
+    "rows_translated": 5419,
+    "output": "build\\saus\\raw\\ddcb791ade90bd968aa8928deda4e346.lsc",
+    "output_size": 238773,
+    "output_sha256": "75794d9879e3b11a786af3e94dce8a381543cc9ca7a52078183ea3a24cd09ba1"
+   },
+   "Locale_SubQuest": {
+    "rows_translated": 654,
+    "output": "build\\saus\\raw\\cb0fe417bc9c3286df235dd29ee87d19.lsc",
+    "output_size": 128576,
+    "output_sha256": "133067f12d495189a82b02ace734c157e3af367899817ad2724f244df41e94f3"
+   },
+   "Locale_SubScenario": {
+    "rows_translated": 121022,
+    "output": "build\\saus\\raw\\dd8c72335e927ee9e7470722d8dfedd6.lsc",
+    "output_size": 40852095,
+    "output_sha256": "82b7a2e2fd28e9faf7bb6b4c28b66f4f3f29ee5d4597eab5c0b412b31a4f6fd7"
+   },
+   "Locale_SuddenMessage": {
+    "rows_translated": 37555,
+    "output": "build\\saus\\raw\\485a4e5a5cc5c52c07946cb7473b9c54.lsc",
+    "output_size": 10093121,
+    "output_sha256": "3efb0a9efad5dd68bc2299aa878493c4eafd4a201ba40a007aeb4b155694e3a6"
+   },
+   "Locale_SuddenStory": {
+    "rows_translated": 31332,
+    "output": "build\\saus\\raw\\881c640344c848ac3f4ec2962aaa07c4.lsc",
+    "output_size": 10133534,
+    "output_sha256": "e9313c4cefb7ceda0264685d202b4dad6c6de47f0a74d3613662a6fdea326594"
+   },
+   "Locale_Surface": {
+    "rows_translated": 371,
+    "output": "build\\saus\\raw\\afd7b3ec4b47db237e623682e11eea98.lsc",
+    "output_size": 120388,
+    "output_sha256": "4ceaeb3d9402657832020ceec34db65fd4042bfaca2fd449cf642e7413296936"
+   },
+   "Locale_SurfaceSkill": {
+    "rows_translated": 118,
+    "output": "build\\saus\\raw\\f222d7bcd090cb01b4b95e1f643ded12.lsc",
+    "output_size": 54489,
+    "output_sha256": "cfdd077844088e95991c596aeb60718b847a19d54449e38f4c95aba0b88b7198"
+   },
+   "Locale_System": {
+    "rows_translated": 10979,
+    "output": "build\\saus\\raw\\bd1ffc09082ff992536b1abdcc739d61.lsc",
+    "output_size": 3468341,
+    "output_sha256": "84a29d0f512a3aa789603482c901848bcf9a5e4097d43daaa3a151f696edfa40"
+   },
+   "Locale_Trigger": {
+    "rows_translated": 1710,
+    "output": "build\\saus\\raw\\5bb2e2585bb8860ceae3bb88c306b1f7.lsc",
+    "output_size": 223049,
+    "output_sha256": "f8b5093c6293e30bff1818fcfd1c8c1ef1a9f65c83a26eb1d6fc13d44a882af9"
+   },
+   "Locale_Tutorial": {
+    "rows_translated": 859,
+    "output": "build\\saus\\raw\\3961b9b7c66b0736a530fa8bd4a3186f.lsc",
+    "output_size": 390595,
+    "output_sha256": "6729b1a67565b1591fa2cd3fe8c787edbc039c13be2c8d5637290db7099438bf"
+   }
+  }
+ },
+ "notes": [
+  "Dataset stores no original English text; only SHA-256 hashes of original EN strings.",
+  "apply_translation.py decrypts NKDB Locale_*.lsc/.lss from your own game, verifies EN hashes and re-encrypts.",
+  "No .nds signature bypass or anti-cheat bypass is included; modified tables need a loader that accepts unsigned files.",
+  "SQLCipher-like keys and game files are not included."
+ ],
+ "revision": "v1.1",
+ "qa_pass": {
+  "revision": "v1.1",
+  "date": "2026-12-24",
+  "tool": "tools/qa_translation.py",
+  "rows_changed": 944,
+  "manual_fixes": 6,
+  "atk_unified_rows": 114,
+  "notes": "Minimal LLM-assisted edits (glossary terms, calques, grammar/punctuation) on QA-flagged rows; original EN hashes unchanged."
+ }
 }

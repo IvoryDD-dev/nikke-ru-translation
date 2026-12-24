@@ -58,6 +58,7 @@
 - 33 таблицы `Locale_*` (`Locale_MainScenario`, `Locale_SubScenario`, `Locale_NikkeEpisode`, `Locale_Counseling`, `Locale_Event`, `Locale_Character`, `Locale_Skill`, `Locale_System`, `Locale_Item`, `Locale_Stage`, `Locale_Tutorial`, `Locale_DaveSystem` и др.);
 - **605 427** строк с непустым английским текстом (606 341 строка всего), **459 609** уникальных строк; переведено **571 943** строки, остальные — имена/почты/ID/служебные нетекстовые строки;
 - дополнительный набор `data/nikke_extra.jsonl.gz`: 263 русских поисковых алиаса персонажей (`CharacterSearchTable_en`), 1 691 поисковое слово навыков (`CharacterSkillSearchTable_en`) и 7 строк `AppInfo`.
+- ревизия **v1.1** (2026-12-24): 944 точечные правки после QA-прохода (глоссарий/термины, кальки, пунктуация, `АТК → ATK` в 114 строках) + 6 ручных правок; `en_sha256` не менялись, см. `tools/qa_translation.py`.
 - переводы хранятся в `data/nikke_ru.jsonl.gz`: `{"table", "key", "en_sha256", "ru"}` — оригинальный английский текст в публичный набор не входит, только его SHA-256;
 - сохранены теги и плейсхолдеры: `<color=#00AEFF>`, `</color>`, `<word_group=10025>`, `</word_group>`, `<b>`, `{0}`, `{description_value_01}`, `{AccountData.NickName}`, `[[REDACT]]`, `[[/REDACT]]`, переносы строк и числа;
 - глоссарий имён и терминов: `data/glossary_ru.tsv`.
@@ -92,7 +93,7 @@ python tools/apply_translation.py --game-dir "C:\NIKKE" --out-dir build
 
 - Источник — только английская версия (`Locale_*.en`). Строки извлечены из собственной копии игры (`tools/extract_nikke.py`), уникальные строки переведены через **GPT-4.1-mini** с постпроверкой (теги/плейсхолдеры/переносы строк 1:1, отсутствие хангыля, проверка длины и утечек латиницы).
 - Ошибочные строки добирались точечными повторами и ручными правками; сборка и шифрование NKDB — `tools/apply_translation.py` (формат NKDB: `tools/nkdb.py`).
-- Проверка: каждый собранный контейнер расшифровывается заново, обновлённые строки сверяются по `Key`, `PRAGMA integrity_check = ok`.
+- Проверка: каждый собранный контейнер расшифровывается заново, обновлённые строки сверяются по `Key`, `PRAGMA integrity_check = ok`. QA-ревизия v1.1: `python tools/qa_translation.py --game-dir "C:\NIKKE" --out-dir qa` — сверяет датасет с оригинальным EN из игры (теги, плейсхолдеры, глоссарий, кальки, латиница, пунктуация) и пишет `qa/qa_report.json` + `qa/qa_candidates.jsonl`.
 
 ## Ограничения
 
