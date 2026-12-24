@@ -9,8 +9,8 @@
   "file": "nikke_ru.jsonl.gz",
   "format": "{\"table\",\"key\",\"en_sha256\",\"ru\"}",
   "rows": 571943,
-  "size": 38819650,
-  "sha256": "3c9c1e756645b8043cbd273d4387079e86ae375e0127b7368edc333270d6abc7",
+  "size": 38819454,
+  "sha256": "de69efb3326bc220ffcebca3da26e288315702cac5ce2148c2394ac515cae34e",
   "tables": {
    "Locale_BeforeInstall": 500,
    "Locale_Bgm": 184,
@@ -306,9 +306,9 @@
   "No .nds signature bypass or anti-cheat bypass is included; modified tables need a loader that accepts unsigned files.",
   "SQLCipher-like keys and game files are not included."
  ],
- "revision": "v1.3.2",
+ "revision": "v1.4",
  "qa_pass": {
-  "revision": "v1.3.2",
+  "revision": "v1.4",
   "date": "2026-12-24",
   "tool": "tools/qa_translation.py",
   "rows_changed_v11": 944,
@@ -316,8 +316,10 @@
   "ark_city_rows": 4835,
   "atk_unified_rows": 114,
   "canonicalization_rows": 3798,
-  "notes": "v1.3: canonical names and terms (Snow White=Белоснежка, Red Hood=Ред Худ, Eden=Эдем, Scarlet=Скарлет, Blanc=Блан, Noir=Нуар, Alice=Алиса, Little Mermaid=Русалочка, Snow Crane=Сноу Крейн, Noise=Нойз, Helm=Хелм, Liter=Литер, Marian=Мариан, Jackal=Джекал, Maid Cafe=Кафе горничных, Champion Arena=Арена Чемпионов, Harmony Cube=Куб Гармонии, Coin Rush=Монетный Раш, Pilgrim Tower=Башня Пилигрима, Missilis=Миссилис/Миссилис Индастри, Tetra=Тетра/Тетра Лайн, Latin character names -> Cyrillic). EN hashes unchanged. v1.3.1: Milk (character) => Милк instead of Молоко (incl. speaker name Locale_Character/141_name); Sugar (character) => Шугар instead of Сахар; literal milk/sugar left unchanged. v1.3.2: full main-character name audit — literal translations replaced by canonical names (Viper=Вайпер, Helm=Хелм, Privaty=Привати, Rupee=Рупи, Dolla=Долла, Novel=Новел, Maiden=Мейден, Mast=Маст, Anchor=Анкер, Guilty=Гилти, Sin=Син, Mint=Минт, Bready=Бреди, Crust=Краст, Label=Лейбл, Tove=Тове, Takina=Такина, Liter=Литер etc.; E.H. instead of У.Я.).",
+  "notes": "v1.3: canonical names and terms (Snow White=Белоснежка, Red Hood=Ред Худ, Eden=Эдем, Scarlet=Скарлет, Blanc=Блан, Noir=Нуар, Alice=Алиса, Little Mermaid=Русалочка, Snow Crane=Сноу Крейн, Noise=Нойз, Helm=Хелм, Liter=Литер, Marian=Мариан, Jackal=Джекал, Maid Cafe=Кафе горничных, Champion Arena=Арена Чемпионов, Harmony Cube=Куб Гармонии, Coin Rush=Монетный Раш, Pilgrim Tower=Башня Пилигрима, Missilis=Миссилис/Миссилис Индастри, Tetra=Тетра/Тетра Лайн, Latin character names -> Cyrillic). EN hashes unchanged. v1.3.1: Milk (character) => Милк instead of Молоко (incl. speaker name Locale_Character/141_name); Sugar (character) => Шугар instead of Сахар; literal milk/sugar left unchanged. v1.3.2: full main-character name audit — literal translations replaced by canonical names (Viper=Вайпер, Helm=Хелм, Privaty=Привати, Rupee=Рупи, Dolla=Долла, Novel=Новел, Maiden=Мейден, Mast=Маст, Anchor=Анкер, Guilty=Гилти, Sin=Син, Mint=Минт, Bready=Бреди, Crust=Краст, Label=Лейбл, Tove=Тове, Takina=Такина, Liter=Литер etc.; E.H. instead of У.Я.). контекстная редактура интерфейса: 328 строк в 6 таблицах (Tutorial, BeforeInstall, CharacterCostume, Outpost, Surface, InAppShopProduct) — свежий перевод с контекстом, слепая A/B-оценка, проверка точности и строгая валидация токенов/тегов; исправлены кальки, падежи имён, термины (навыки Взрыва, Потерянные реликвии, Пропуск миссии/события, Абсолют, Вордресс, Каунтерс), ё и пунктуация; 92 спорных кандидата отклонено вручную/правилами.",
   "milk_sugar_rows": 182,
-  "character_name_fixes": 566
+  "character_name_fixes": 566,
+  "context_edit_rows": 328,
+  "context_edit_report": "apply_v14_report.json"
  }
 }
