@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NIKKE RU — русский перевод GODDESS OF VICTORY: NIKKE (PC 153.6.10) | скачать русификатор</title>
-<meta name="description" content="Русский перевод GODDESS OF VICTORY: NIKKE (PC 153.6.10): 606 341 строка (605 427 EN), 459 609 уникальных строк, 33 таблицы Locale_* + поисковые таблицы — сюжет, интерфейс, персонажи, навыки и события. Данные и патчер для своей копии игры. NIKKE Russian translation / RU localization.">
-<meta name="keywords" content="NIKKE, русский перевод NIKKE, русификатор NIKKE, Goddess of Victory NIKKE RU, NIKKE русский, NIKKE локализация, скачать русификатор NIKKE, NIKKE 153.6.10, Nikke Russian translation, Nikke RU localization, Locale lsc, NKDB">
+<meta name="description" content="Русский перевод GODDESS OF VICTORY: NIKKE (PC 153.6.10): 606 341 строка (605 427 EN), 459 609 уникальных строк, 33 таблицы Locale_* + поисковые таблицы — сюжет, интерфейс, персонажи, навыки и события. Онлайн-установщик одним EXE для PC-клиента, данные и патчер для своей копии игры. NIKKE Russian translation / RU localization.">
+<meta name="keywords" content="NIKKE, русский перевод NIKKE, русификатор NIKKE, Goddess of Victory NIKKE RU, NIKKE русский, NIKKE локализация, скачать русификатор NIKKE, онлайн русификатор NIKKE, NIKKE 153.6.10, Nikke Russian translation, Nikke RU localization, Locale lsc, NKDB">
 <link rel="canonical" href="https://ivorydd-dev.github.io/nikke-ru-translation/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta property="og:title" content="NIKKE RU — русский перевод GODDESS OF VICTORY: NIKKE (PC 153.6.10)">
-<meta property="og:description" content="Полный русский перевод текста NIKKE: 604 325 строк, 33 таблицы Locale_*, данные и патчер. Скачать релиз v1.">
+<meta property="og:description" content="Полный русский перевод текста NIKKE: 604 325 строк, 33 таблицы Locale_*, данные, патчер и онлайн-установщик для PC-клиента. Скачать бесплатно.">
 <meta property="og:url" content="https://ivorydd-dev.github.io/nikke-ru-translation/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://ivorydd-dev.github.io/nikke-ru-translation/assets/banner.svg">
@@ -22,10 +22,10 @@
   "alternateName": ["Русификатор NIKKE", "NIKKE Russian translation", "NIKKE RU localization", "Goddess of Victory NIKKE русский перевод"],
   "operatingSystem": "Windows",
   "applicationCategory": "GameApplication",
-  "softwareVersion": "v1 (game 153.6.10)",
+  "softwareVersion": "v1 + online installer (game 153.6.10)",
   "inLanguage": ["ru", "en"],
   "description": "Русский перевод текста GODDESS OF VICTORY: NIKKE (PC 153.6.10): 606 341 строка в 33 таблицах Locale_* (сюжет, интерфейс, персонажи, навыки, события, предметы), поисковые алиасы и AppInfo, набор данных и патчер.",
-  "downloadUrl": "https://github.com/IvoryDD-dev/nikke-ru-translation/releases/latest",
+  "downloadUrl": "https://github.com/IvoryDD-dev/nikke-ru-translation/releases/latest/download/NIKKE_RU_Online_Setup.exe",
   "codeRepository": "https://github.com/IvoryDD-dev/nikke-ru-translation",
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
   "license": "https://github.com/IvoryDD-dev/nikke-ru-translation/blob/main/LICENSE"
@@ -70,7 +70,8 @@
     <p class="sub"><strong>Скачать русификатор NIKKE</strong> (GODDESS OF VICTORY: NIKKE, PC 153.6.10): русский перевод сюжета, интерфейса, персонажей, навыков, событий и предметов. 606 341 строка в 33 таблицах <code>Locale_*</code> + русские поисковые алиасы и AppInfo.</p>
     <p class="en">NIKKE Russian translation / RU localization for PC 153.6.10: full text dataset + patch builder.</p>
     <div class="buttons">
-      <a class="btn primary" href="https://github.com/IvoryDD-dev/nikke-ru-translation/releases/latest">Скачать релиз</a>
+      <a class="btn primary" href="https://github.com/IvoryDD-dev/nikke-ru-translation/releases/latest/download/NIKKE_RU_Online_Setup.exe">Скачать онлайн-установщик (EXE)</a>
+      <a class="btn" href="https://github.com/IvoryDD-dev/nikke-ru-translation/releases/tag/v1">Релиз v1 (данные и патчер)</a>
       <a class="btn" href="https://github.com/IvoryDD-dev/nikke-ru-translation">GitHub</a>
     </div>
   </header>
@@ -83,6 +84,18 @@
   </div>
 
   <section>
+    <h2>Онлайн-установщик для PC-клиента (Windows x64)</h2>
+    <p><a href="https://github.com/IvoryDD-dev/nikke-ru-translation/releases/latest/download/NIKKE_RU_Online_Setup.exe"><strong>Скачать NIKKE_RU_Online_Setup.exe</strong></a> (~54 МБ) — один файл для установленной официальной PC-версии NIKKE. Python и отдельная загрузка данных не нужны, готовые базы в EXE не входят.</p>
+    <ol>
+      <li>Закрой игру и лаунчер, запусти <code>NIKKE_RU_Online_Setup.exe</code>.</li>
+      <li>Установщик сам найдёт папку игры, локально соберёт 36 русских SQLite-баз из твоих файлов игры (с проверкой <code>en_sha256</code>), сохранит бэкап оригинального <code>sqlite3.dll</code> и поставит clean-room прокси.</li>
+      <li>Запусти игру через официальный лаунчер NIKKE; в настройках игры должен быть выбран <strong>English</strong> — перевод подменяет английские строки.</li>
+    </ol>
+    <p>Удаление: запусти установщик ещё раз и выбери «Удалить» или запусти <code>%LOCALAPPDATA%\NIKKE_RU\uninstall.cmd</code> — оригинальный <code>sqlite3.dll</code> вернётся на место. После обновления игры просто запусти установщик заново. SHA-256 — в <code>SHA256SUMS.txt</code> в релизе; исходники установщика и прокси — в папке <code>online/</code> репозитория.</p>
+    <div class="note"><strong>Риск:</strong> установка подменяет <code>sqlite3.dll</code> онлайн-клиента. Это может нарушать пользовательское соглашение и правила игры (включая античит), возможен бан аккаунта. Используй только на свой страх и риск. Проект некоммерческий и не аффилирован с Shift Up Corp. / Proxima Beta; по требованию правообладателя материалы будут удалены.</div>
+  </section>
+
+  <section>
     <h2>Что переведено</h2>
     <ul>
       <li><strong>Сюжет:</strong> MainScenario, SubScenario, NikkeEpisode, SuddenStory, SideStory, Event.</li>
@@ -93,9 +106,10 @@
   </section>
 
   <section>
-    <h2>Как применить</h2>
+    <h2>Как применить (офлайн-патч файлов)</h2>
+    <p>Для официального онлайн-клиента используй <a href="#онлайн-установщик-для-pc-клиента-windows-x64">онлайн-установщик выше</a>. Способ ниже собирает модифицированные <code>.lsc</code>/<code>.lss</code> для локального или приватного сервера.</p>
     <ol>
-      <li>Скачай релиз (данные <code>data/nikke_ru.jsonl.gz</code>, <code>data/nikke_extra.jsonl.gz</code>, <code>tools/</code>, документацию) и распакуй.</li>
+      <li>Скачай релиз v1 (данные <code>data/nikke_ru.jsonl.gz</code>, <code>data/nikke_extra.jsonl.gz</code>, <code>tools/</code>, документацию) и распакуй.</li>
       <li>Установи Python 3.10+ и <code>pycryptodome</code>: <code>pip install pycryptodome</code>.</li>
       <li>Запусти сборку из своей копии игры (нужна установленная NIKKE 153.6.10):</li>
     </ol>
