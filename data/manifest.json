@@ -9,8 +9,8 @@
   "file": "nikke_ru.jsonl.gz",
   "format": "{\"table\",\"key\",\"en_sha256\",\"ru\"}",
   "rows": 571943,
-  "size": 38821505,
-  "sha256": "97c4f3fb8d463345d09625ac59b906284888fcfd45f0e3dff293b1b6ec9a7c43",
+  "size": 38820804,
+  "sha256": "fb2725acc5246b91e548f8b975868489b97ce7637b6fb0c899a76764cef7ab08",
   "tables": {
    "Locale_BeforeInstall": 500,
    "Locale_Bgm": 184,
